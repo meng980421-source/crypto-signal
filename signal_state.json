@@ -1,11 +1,11 @@
 {
   "ETH/USDT:USDT": {
-    "last_bar": "2026-12-02 17:15:00+00:00",
+    "last_bar": "2026-12-03 19:00:00+00:00",
     "open_long": null,
     "open_short": null
   },
   "BTC/USDT:USDT": {
-    "last_bar": "2026-12-02 17:15:00+00:00",
+    "last_bar": "2026-12-03 19:00:00+00:00",
     "open_long": null,
     "open_short": null
   },
@@ -19,5 +19,18 @@
     "loss_trades": 0,
     "win_rate": 0.0,
     "total_pnl_pct": 0.0
-  }
+  },
+  "history": [
+    {
+      "symbol": "BTC",
+      "direction": "long",
+      "entry_time": "2026-12-02 22:45:00+00:00",
+      "entry_price": 59173.5,
+      "stop_price": 58342.284,
+      "tp_price": 60728.6,
+      "exit_time": "2026-12-03 05:15:00+00:00",
+      "exit_reason": "sl",
+      "pnl_pct": -1.0906
+    }
+  ]
 }
