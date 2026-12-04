@@ -3,14 +3,15 @@
     "start_date": "2026-06-11",
     "end_date": "2026-06-16",
     "initial_capital": 10000,
-    "current_capital": 10000,
-    "total_trades": 0,
+    "current_capital": 9900.0,
+    "total_trades": 1,
     "win_trades": 0,
-    "loss_trades": 0,
+    "loss_trades": 1,
     "win_rate": 0.0,
-    "total_pnl_pct": 0.0
+    "total_pnl_pct": -1.0
   },
-  "open_positions": [
+  "open_positions": [],
+  "closed_trades": [
     {
       "symbol": "BTC/USDT:USDT",
       "direction": "long",
@@ -18,10 +19,14 @@
       "entry_price": 59173.5,
       "stop_price": 58342.284,
       "tp_price": 60728.6,
+      "exit_time": "2026-12-04 09:45:00+00:00",
+      "exit_reason": "sl",
+      "exit_price": 58342.284,
       "qty": 0.120306,
       "position_usdt": 7118.91,
-      "leverage": 0.71
+      "leverage": 0.71,
+      "pnl_usdt": -100.0,
+      "pnl_pct": -1.0
     }
-  ],
-  "closed_trades": []
+  ]
 }
